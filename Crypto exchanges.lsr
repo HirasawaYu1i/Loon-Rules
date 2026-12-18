@@ -1,0 +1,19 @@
+# 家宽出口规则集
+# 用法: 托管到 GitHub 后在 [Remote Rule] 引用, policy=🇺🇸美国家宽出口
+# 注意: 文件内不写策略组, 只写匹配条件
+
+# Muse
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,facebook.com
+
+# X
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,t.co
+
+# PayPal
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,paypal.me
