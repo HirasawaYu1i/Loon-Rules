@@ -1,19 +1,27 @@
-# 家宽出口规则集
-# 用法: 托管到 GitHub 后在 [Remote Rule] 引用, policy=🇺🇸美国家宽出口
-# 注意: 文件内不写策略组, 只写匹配条件
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okcoin.com
+DOMAIN-SUFFIX,oklink.com
 
-# Muse
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,metaaivm.com
-DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.me
+DOMAIN-SUFFIX,bnbstatic.com
+DOMAIN-SUFFIX,binance.vision
 
-# X
-DOMAIN-SUFFIX,x.com
-DOMAIN-SUFFIX,twitter.com
-DOMAIN-SUFFIX,twimg.com
-DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bytick.com
 
-# PayPal
-DOMAIN-SUFFIX,paypal.com
-DOMAIN-SUFFIX,paypalobjects.com
-DOMAIN-SUFFIX,paypal.me
+DOMAIN-SUFFIX,bitget.com
+DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,gate.com
+DOMAIN-SUFFIX,htx.com
+DOMAIN-SUFFIX,huobi.com
+DOMAIN-SUFFIX,kucoin.com
+DOMAIN-SUFFIX,mexc.com
+DOMAIN-SUFFIX,bingx.com
+DOMAIN-SUFFIX,coinex.com
+DOMAIN-SUFFIX,bitmart.com
+DOMAIN-SUFFIX,phemex.com
+DOMAIN-SUFFIX,deribit.com
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,bitfinex.com
